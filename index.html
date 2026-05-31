@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rara Aulia Nur | Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="brand">
+        <div>
+          <h1>Rara Aulia Nur</h1>
+          <p class="tagline">Futuristic Web Experience</p>
+        </div>
+      </div>
+      <ul class="nav-list">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Keterampilan</a></li>
+        <li><a href="#reviews">Review</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Halo, saya Rara</p>
+          <h2>Desain web futuristik dengan kesan elegan dan interaktif.</h2>
+          <p>Saya membuat portofolio modern yang responsif, dinamis, dan profesional untuk menampilkan keterampilan serta review klien.</p>
+          <div class="hero-actions">
+            <button class="primary-btn" id="exploreButton">Lihat Keterampilan</button>
+            <a class="secondary-btn" href="#contact">Hubungi Saya</a>
+          </div>
+        </div>
+        <div class="hero-visual"></div>
+      </section>
+
+      <section id="about" class="section about">
+        <div class="section-title">
+          <span>01</span>
+          <h3>Tentang Saya</h3>
+        </div>
+        <div class="cards-grid">
+          <article class="card glass">
+            <h4>Visi Kreatif</h4>
+            <p>Menghadirkan tampilan digital yang modern, bersih, dan penuh karakter dengan sentuhan futuristik.</p>
+          </article>
+          <article class="card glass">
+            <h4>Pengembangan</h4>
+            <p>Front-end responsif, interaksi halus, dan desain UI/UX yang mudah dinavigasi.</p>
+          </article>
+          <article class="card glass">
+            <h4>Interaksi</h4>
+            <p>Animasi halus, review dinamis, dan komponen yang mendorong pengalaman pengguna premium.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="section skills">
+        <div class="section-title">
+          <span>02</span>
+          <h3>Keterampilan</h3>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card glass">
+            <h4>HTML & CSS</h4>
+            <div class="progress-bar"><span style="width: 95%"></span></div>
+          </div>
+          <div class="skill-card glass">
+            <h4>JavaScript</h4>
+            <div class="progress-bar"><span style="width: 90%"></span></div>
+          </div>
+          <div class="skill-card glass">
+            <h4>UI/UX Design</h4>
+            <div class="progress-bar"><span style="width: 88%"></span></div>
+          </div>
+          <div class="skill-card glass">
+            <h4>Responsive Layout</h4>
+            <div class="progress-bar"><span style="width: 92%"></span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="reviews" class="section reviews">
+        <div class="section-title">
+          <span>03</span>
+          <h3>Review Orang</h3>
+        </div>
+        <div class="review-card glass">
+          <p id="reviewText">Memuat review...</p>
+          <p id="reviewAuthor">—</p>
+          <div class="review-controls">
+            <button class="control-btn" id="prevReview">Sebelumnya</button>
+            <button class="control-btn" id="nextReview">Selanjutnya</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="section-title">
+          <span>04</span>
+          <h3>Hubungi & Eksplor</h3>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card glass">
+            <h4>Pilih Produk</h4>
+            <select id="product-select">
+              <option value="product1">Product 1</option>
+              <option value="product2">Product 2</option>
+              <option value="product3">Product 3</option>
+            </select>
+            <p id="productDescription">Pilih produk untuk melihat ringkasan.</p>
+          </div>
+          <div class="contact-card glass">
+            <h4>Informasi Kontak</h4>
+            <p>Butuh website modern yang keren? Kirim pesan dan mari bicarakan ide kamu.</p>
+            <a class="secondary-btn" href="mailto:hi@example.com">Kirim Email</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; <span id="year"></span> Rara Aulia Nur. Semua hak cipta dilindungi.</p>
+    </footer>
+
+    <script src="rr.js"></script>
+  </body>
+</html>
